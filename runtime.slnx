@@ -1,6 +1,7 @@
-﻿<Solution>
+<Solution>
   <Project Path="Nox.Relay.Core.csproj" />
   <Project Path="Nox.Interactions.csproj" />
+  <Project Path="uLipSync.Runtime.csproj" />
   <Project Path="Nox.Worlds.Runtime.csproj" />
   <Project Path="Unity.XR.OpenXR.csproj" />
   <Project Path="ThryAssemblyDefinition.csproj" />
@@ -11,20 +12,22 @@
   <Project Path="NaughtyAttributes.Editor.csproj" />
   <Project Path="Nox.Sessions.Runtime.csproj" />
   <Project Path="Unity.XR.OpenXR.Editor.Tests.csproj" />
+  <Project Path="Nox.CCK.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="Nox.Offline.Runtime.csproj" />
+  <Project Path="VIVE.OpenXR.csproj" />
   <Project Path="Nox.Sessions.csproj" />
   <Project Path="Nox.Assets.Editor.csproj" />
   <Project Path="Nox.Relay.Runtime.csproj" />
   <Project Path="Nox.Avatars.Pipeline.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
   <Project Path="Nox.CCK.Avatars.Menus.csproj" />
-  <Project Path="Nox.CCK.csproj" />
   <Project Path="Poiyomi.ModularShaderSystem.csproj" />
   <Project Path="Nox.Servers.Runtime.csproj" />
   <Project Path="Nox.ModLoader.csproj" />
   <Project Path="Nox.FFmpeg.csproj" />
   <Project Path="SteamVR_Editor.csproj" />
+  <Project Path="Nox.CCK.UI.csproj" />
   <Project Path="Nox.Editor.Panel.csproj" />
   <Project Path="Autohand.XR.Editor.csproj" />
   <Project Path="Nox.CCK.Network.csproj" />
@@ -45,6 +48,7 @@
   <Project Path="Nox.UI.csproj" />
   <Project Path="Nox.CCK.Worlds.Spawns.csproj" />
   <Project Path="SteamVR_Input_Editor.csproj" />
+  <Project Path="Nox.GameBuilder.Pipeline.csproj" />
   <Project Path="Nox.CCK.Scripting.csproj" />
   <Project Path="Nox.XR.csproj" />
   <Project Path="Nox.Instances.Runtime.csproj" />
@@ -53,6 +57,7 @@
   <Project Path="Nox.CCK.Worlds.Modules.Editor.csproj" />
   <Project Path="Nox.CCK.Audio.csproj" />
   <Project Path="Nox.Users.Runtime.csproj" />
+  <Project Path="uLipSync.Editor.csproj" />
   <Project Path="Nox.XR.Editor.csproj" />
   <Project Path="Nox.Avatars.csproj" />
   <Project Path="Nox.CCK.Avatars.Rigging.csproj" />
@@ -62,16 +67,17 @@
   <Project Path="Nox.Avatars.AutoHand.csproj" />
   <Project Path="Nox.XR.Player.csproj" />
   <Project Path="Unity.XR.OpenXR.Editor.csproj" />
-  <Project Path="Nox.UI.Runtime.csproj" />
   <Project Path="Nox.VideoPlayer.csproj" />
+  <Project Path="Nox.UI.Runtime.csproj" />
   <Project Path="Nox.Audio.Runtime.csproj" />
   <Project Path="Nox.CCK.Avatars.Parameters.csproj" />
   <Project Path="Nox.Social.Clients.csproj" />
   <Project Path="Nox.Jint.Runtime.csproj" />
-  <Project Path="Nox.Terminal.Runtime.csproj" />
   <Project Path="Nox.Notifications.csproj" />
+  <Project Path="Nox.Sessions.Clients.csproj" />
   <Project Path="Nox.Worlds.Modules.Runtime.csproj" />
   <Project Path="Unity.XR.OpenXR.Ubuntu.Tests.csproj" />
+  <Project Path="Nox.Terminal.Runtime.csproj" />
   <Project Path="Nox.Editor.csproj" />
   <Project Path="Nox.CCK.Mirror.csproj" />
   <Project Path="Nox.Avatars.RigBuilder.Runtime.csproj" />
@@ -97,7 +103,6 @@
   <Project Path="Nox.CCK.Avatars.Scale.csproj" />
   <Project Path="Nox.CCK.Avatars.StateMachines.csproj" />
   <Project Path="Nox.Users.csproj" />
-  <Project Path="Nox.CCK.UI.csproj" />
   <Project Path="Nox.Table.csproj" />
   <Project Path="Nox.AssetBundles.Runtime.csproj" />
   <Project Path="Nox.CCK.Jiggles.csproj" />
@@ -114,6 +119,7 @@
   <Project Path="Nox.Table.Runtime.csproj" />
   <Project Path="Nox.Desktop.Runtime.csproj" />
   <Project Path="Nox.CCK.Worlds.ShaderVariants.csproj" />
+  <Project Path="VIVE.OpenXR.Editor.csproj" />
   <Project Path="Autohand.XR.csproj" />
   <Project Path="Nox.Avatars.FinalIK.Runtime.csproj" />
   <Project Path="Nox.CCK.Jint.csproj" />
@@ -148,6 +154,7 @@
   <Project Path="Nox.Servers.csproj" />
   <Project Path="ThryExternal.csproj" />
   <Project Path="Nox.Controllers.csproj" />
+  <Project Path="Nox.Media.Runtime.csproj" />
   <Project Path="Nox.GameBuilder.csproj" />
   <Project Path="Nox.Relay.Tests.csproj" />
   <Project Path="Nox.Sessions.Jint.Runtime.csproj" />
@@ -170,17 +177,16 @@
   <Project Path="Unity.XR.OpenXR.Features.ConformanceAutomation.csproj" />
   <Project Path="Nox.AssetBundles.csproj" />
   <Project Path="Nox.Entities.Runtime.csproj" />
-  <Project Path="Nox.GameBuilder.Pipeline.csproj" />
   <Project Path="Unity.XR.OpenXR.Features.MockRuntime.csproj" />
   <Project Path="Nox.Avatars.Menus.csproj" />
   <Project Path="Nox.Worlds.Spawns.csproj" />
   <Project Path="Nox.CCK.AssetBundles.csproj" />
+  <Project Path="Nox.CCK.Security.csproj" />
   <Project Path="Nox.Portals.Pipeline.csproj" />
   <Project Path="Nox.Avatars.Parameters.csproj" />
   <Project Path="Nox.CCK.Nameplate.csproj" />
   <Project Path="Nox.Scripting.csproj" />
   <Project Path="Nox.Terminal.csproj" />
-  <Project Path="Nox.Sessions.Clients.csproj" />
   <Project Path="Nox.CCK.Avatars.Hand.csproj" />
   <Project Path="Nox.XR.OpenXR.Editor.csproj" />
   <Project Path="Unity.XR.OpenXR.Features.OculusQuestSupport.csproj" />
@@ -194,6 +200,7 @@
   <Project Path="Nox.CCK.Sessions.csproj" />
   <Project Path="Nox.Scripting.Runtime.csproj" />
   <Project Path="Unity.XR.OpenXR.Features.MetaQuestSupport.csproj" />
+  <Project Path="Discord.Sdk.Editor.csproj" />
   <Project Path="Unity.XR.OpenXR.Features.RuntimeDebugger.Editor.csproj" />
   <Project Path="SteamVR_Windows_EditorHelper.csproj" />
   <Project Path="Nox.CCK.Worlds.Entities.csproj" />
@@ -203,6 +210,7 @@
   <Project Path="Unity.XR.OpenXR.TestTooling.csproj" />
   <Project Path="Nox.Avatars.Camera.csproj" />
   <Project Path="Nox.Statistics.Runtime.csproj" />
+  <Project Path="Discord.Sdk.csproj" />
   <Project Path="Nox.Avatars.Voice.csproj" />
   <Project Path="Nox.CCK.Avatars.Common.csproj" />
   <Project Path="Nox.CCK.Worlds.CustomMenu.csproj" />

@@ -2,8 +2,8 @@
   "dependencies": {
     "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
     "com.gator-dragon-games.jigglephysics": "https://github.com/naelstrof/JigglePhysics.git#upm",
-    "com.hecomi.ulipsync": "https://github.com/hecomi/uLipSync.git#upm",
-    "com.htc.upm.vive.openxr": "https://github.com/ViveSoftware/VIVE-OpenXR-Unity.git?path=com.htc.upm.vive.openxr",
+    "com.hecomi.ulipsync": "file:com.hecomi.ulipsync",
+    "com.htc.upm.vive.openxr": "file:com.htc.upm.vive.openxr",
     "com.spoiledcat.git": "1.0.62",
     "com.unity.2d.sprite": "1.0.0",
     "com.unity.ai.inference": "2.6.1",

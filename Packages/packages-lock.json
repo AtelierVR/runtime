@@ -7,6 +7,12 @@
       "dependencies": {},
       "hash": "f213ff497e4ff462a77319cf677cf20cc0860ca9"
     },
+    "com.discord.partnersdk": {
+      "version": "file:com.discord.partnersdk",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
     "com.dreadscripts.hierarchyplus": {
       "version": "file:com.dreadscripts.hierarchyplus",
       "depth": 0,
@@ -30,26 +36,24 @@
       "hash": "6e570101c19bee452a31e0f75acb304ebbac8471"
     },
     "com.hecomi.ulipsync": {
-      "version": "https://github.com/hecomi/uLipSync.git#upm",
+      "version": "file:com.hecomi.ulipsync",
       "depth": 0,
-      "source": "git",
+      "source": "embedded",
       "dependencies": {
         "com.unity.burst": "1.4.11",
         "com.unity.mathematics": "1.2.5"
-      },
-      "hash": "ece3272762f2148dd8d3e658ec04fcbd79d4d97e"
+      }
     },
     "com.htc.upm.vive.openxr": {
-      "version": "https://github.com/ViveSoftware/VIVE-OpenXR-Unity.git?path=com.htc.upm.vive.openxr",
+      "version": "file:com.htc.upm.vive.openxr",
       "depth": 0,
-      "source": "git",
+      "source": "embedded",
       "dependencies": {
         "com.unity.xr.management": "4.2.1",
         "com.unity.inputsystem": "1.7.0",
         "com.unity.xr.openxr": "1.12.1",
         "com.unity.xr.interaction.toolkit": "2.5.4"
-      },
-      "hash": "25a5fd212420688952ead9deba735357656278ec"
+      }
     },
     "com.keviniglesias.basicmotions": {
       "version": "file:com.keviniglesias.basicmotions",
@@ -800,6 +804,12 @@
     },
     "nox.main": {
       "version": "file:nox.main",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
+    "nox.media": {
+      "version": "file:nox.media",
       "depth": 0,
       "source": "embedded",
       "dependencies": {}
