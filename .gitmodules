@@ -176,3 +176,6 @@
 	path = Packages/nox.interactions
 	url = git@github.com:AtelierVR/nox.interactions.git
 	branch = main
+[submodule "Packages/nox.media"]
+	path = Packages/nox.media
+	url = git@github.com:AtelierVR/nox.media.git
