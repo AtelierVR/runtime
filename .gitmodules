@@ -188,3 +188,6 @@
 [submodule "Packages/nox.sessions.v8"]
 	path = Packages/nox.sessions.v8
 	url = git@github.com:AtelierVR/nox.sessions.v8.git
+[submodule "Packages/nox.panels"]
+	path = Packages/nox.panels
+	url = git@github.com:AtelierVR/nox.panels.git
