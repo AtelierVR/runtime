@@ -13,12 +13,6 @@
       "source": "embedded",
       "dependencies": {}
     },
-    "com.dreadscripts.hierarchyplus": {
-      "version": "file:com.dreadscripts.hierarchyplus",
-      "depth": 0,
-      "source": "embedded",
-      "dependencies": {}
-    },
     "com.earnestrobot.autohand": {
       "version": "file:com.earnestrobot.autohand",
       "depth": 0,
