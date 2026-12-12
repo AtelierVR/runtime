@@ -139,9 +139,6 @@
 [submodule "Packages/nox.servers"]
 	path = Packages/nox.servers
 	url = git@github.com:AtelierVR/nox.servers.git
-[submodule "Packages/nox.sessions.jint"]
-	path = Packages/nox.sessions.jint
-	url = git@github.com:AtelierVR/nox.sessions.jint.git
 [submodule "Packages/nox.statistics"]
 	path = Packages/nox.statistics
 	url = git@github.com:AtelierVR/nox.statistics.git
