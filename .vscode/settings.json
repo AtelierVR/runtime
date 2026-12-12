@@ -18,7 +18,7 @@
         "*.sln": "*.csproj"
     },
     "dotnet.defaultSolution": "runtime.slnx",
-    "dotnet.preferCSharpExtension": true,
+    "dotnet.preferCSharpExtension": false,
     "[csharp]": {
         "editor.insertSpaces": false,
         "editor.tabSize": 4,
@@ -42,7 +42,6 @@
         "**/bin/**": true,
         "**/Build/**": true,
         "**/build/**": true,
-        "**/UserSettings/**": true,
-        "**/Packages/**": true
+        "**/UserSettings/**": true
     }
 }
