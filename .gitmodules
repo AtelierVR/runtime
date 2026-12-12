@@ -127,9 +127,6 @@
 [submodule "Packages/nox.instances"]
 	path = Packages/nox.instances
 	url = git@github.com:AtelierVR/nox.instances.git
-[submodule "Packages/nox.jint"]
-	path = Packages/nox.jint
-	url = git@github.com:AtelierVR/nox.jint.git
 [submodule "Packages/nox.main"]
 	path = Packages/nox.main
 	url = git@github.com:AtelierVR/nox.main.git
@@ -179,3 +176,15 @@
 [submodule "Packages/nox.media"]
 	path = Packages/nox.media
 	url = git@github.com:AtelierVR/nox.media.git
+[submodule "Packages/nox.v8"]
+	path = Packages/nox.v8
+	url = git@github.com:AtelierVR/nox.v8.git
+[submodule "Packages/nox.camera"]
+	path = Packages/nox.camera
+	url = git@github.com:AtelierVR/nox.camera.git
+[submodule "Packages/nox.flux"]
+	path = Packages/nox.flux
+	url = git@github.com:AtelierVR/nox.flux.git
+[submodule "Packages/nox.sessions.v8"]
+	path = Packages/nox.sessions.v8
+	url = git@github.com:AtelierVR/nox.sessions.v8.git
