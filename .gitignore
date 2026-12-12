@@ -151,3 +151,6 @@ Packages/packages-lock.json
 
 # Local jint checkout: dropped from the submodule registry, kept for reference
 /Packages/nox.jint/
+
+# Local jint checkout: dropped from the submodule registry, kept for reference
+/Packages/nox.sessions.jint/
