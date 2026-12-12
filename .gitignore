@@ -148,3 +148,6 @@ Packages/packages-lock.json
 /Assets/Library.meta
 *.gen.props
 /ProjectSettings/PackageManager.policy
+
+# Local jint checkout: dropped from the submodule registry, kept for reference
+/Packages/nox.jint/
