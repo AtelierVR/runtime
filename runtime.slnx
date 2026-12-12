@@ -22,7 +22,6 @@
   <Folder Name="/Packages/">
     <Project Path="Packages/com.discord.partnersdk/Editor/Discord.Sdk.Editor.gen.csproj" />
     <Project Path="Packages/com.discord.partnersdk/Runtime/Discord.Sdk.gen.csproj" />
-    <Project Path="Packages/com.dreadscripts.hierarchyplus/Editor/com.dreadscripts.hierarchyplus.Editor.gen.csproj" />
     <Project Path="Packages/com.earnestrobot.autohand/AutoHandAssembly.gen.csproj" />
     <Project Path="Packages/com.earnestrobot.autohand/Examples/Scenes/OpenXR/Scripts/Autohand.OpenXR.gen.csproj" />
     <Project Path="Packages/com.earnestrobot.autohand/Examples/Scenes/OpenXR/Scripts/Editor/Autohand.OpenXR.Editor.gen.csproj" />
@@ -168,7 +167,8 @@
     <Project Path="Packages/nox.notifications/SDK/Nox.Notifications.gen.csproj" />
     <Project Path="Packages/nox.offline/Runtime/Nox.Offline.Runtime.gen.csproj" />
     <Project Path="Packages/nox.panels/Editor/Nox.Panels.Editor.gen.csproj" />
-    <Project Path="Packages/nox.panels/Nox.Panels.gen.csproj" />
+    <Project Path="Packages/nox.panels/Runtime/Nox.Panels.Runtime.gen.csproj" />
+    <Project Path="Packages/nox.panels/SDK/Nox.Panels.gen.csproj" />
     <Project Path="Packages/nox.players/Runtime/Nox.Players.Runtime.gen.csproj" />
     <Project Path="Packages/nox.players/SDK/Nox.Players.gen.csproj" />
     <Project Path="Packages/nox.portals/CCK/Nox.CCK.Portals.gen.csproj" />
