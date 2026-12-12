@@ -3,13 +3,13 @@ import console from 'console';
 import { from } from 'buffer';
 import { setTimeout } from 'scheduler';
 
-export let exports = {
-    result: null,
-    host: "localhost",
-    port: 8080,
-    /** Nombre maximum de lignes conservées dans le tampon du terminal. */
-    maxRows: 200
-};
+/**
+ * @export {TextMeshProUGUI} result  Terminal d'affichage du client.
+ * @export {string} host = "localhost"  Hôte du serveur TCP.
+ * @export {number} port = 8080         Port du serveur TCP.
+ * @export {number} maxRows = 200       Nombre maximum de lignes conservées.
+ */
+import { result, host, port, maxRows } from 'nox:exports';
 
 let socket = null;
 let destroyed = false;
@@ -73,7 +73,7 @@ function newLine() {
     cursorRow++;
     ensureRow(cursorRow);
 
-    const max = Math.max(1, exports.maxRows || 200);
+    const max = Math.max(1, maxRows || 200);
     while (screen.length > max) {
         screen.shift();
         cursorRow = Math.max(0, cursorRow - 1);
@@ -305,14 +305,14 @@ export function onUpdate() {
 
     needPrint = false;
 
-    if (exports.result)
-        exports.result.text = pendingText;
+    if (result)
+        result.text = pendingText;
 }
 
 async function loop() {
     if (destroyed) return;
 
-    console.log(`[TCP Client] Connecting to ${exports.host}:${exports.port}...`);
+    console.log(`[TCP Client] Connecting to ${host}:${port}...`);
 
     // Nouvelle connexion : on repart d'un écran propre
     resetScreen();
@@ -333,16 +333,16 @@ async function loop() {
 
 async function tryConnect() {
     try {
-        socket = await connect(exports.host, exports.port);
+        socket = await connect(host, port);
         if (destroyed || !socket?.connected) return;
 
-        console.log(`[TCP Client] Connected to ${exports.host}:${exports.port}`);
+        console.log(`[TCP Client] Connected to ${host}:${port}`);
 
         // Indique que la connexion est établie
         print("connected");
 
         socket.on("data", (data) => {
-            if (destroyed || !exports.result)
+            if (destroyed || !result)
                 return;
 
             // Chaque chunk est interprété par le terminal virtuel (curseur, clear…)
@@ -384,8 +384,8 @@ export async function onDestroy() {
     needPrint = false;
     resetScreen();
 
-    if (exports.result)
-        exports.result.text = "disconnected";
+    if (result)
+        result.text = "disconnected";
 
     if (socket) {
         await socket.close();

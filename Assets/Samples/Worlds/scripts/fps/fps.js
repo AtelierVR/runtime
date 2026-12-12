@@ -1,16 +1,16 @@
 import time from 'time';
-import console from 'console';
 
-export let exports = {
-    pattern: "{fps} FPS",
-    result: null
-};
+/**
+ * @export {string} pattern = "{fps} FPS"  Gabarit du texte, `{fps}` = images par seconde.
+ * @export {TextMeshProUGUI} result        Composant recevant le texte.
+ */
+import { pattern, result } from 'nox:exports';
 
 let frameCount = 0;
 let elapsedTime = 0;
 
 export function onUpdate() {
-    if (!exports.result || !exports.pattern)
+    if (!result || !pattern)
         return;
 
     frameCount++;
@@ -18,8 +18,8 @@ export function onUpdate() {
 
     if (elapsedTime >= 1.0) {
         const fps = Math.round(frameCount / elapsedTime);
-        const text = exports.pattern.replace("{fps}", fps);
-        exports.result.text = text;
+        const text = pattern.replace("{fps}", fps);
+        result.text = text;
         frameCount = 0;
         elapsedTime = 0;
     }

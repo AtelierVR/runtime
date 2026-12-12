@@ -2,9 +2,10 @@ import console from 'console';
 import { from as bufferFrom, toString as bufferToString } from 'buffer';
 import { getPublic, setPublic } from 'tables';
 
-export let exports = {
-    result: null,
-};
+/**
+ * @export {TextMeshProUGUI} result  Journal du compteur.
+ */
+import { result } from 'nox:exports';
 
 let count = 0;
 let lastClickTime = 0;
@@ -12,8 +13,8 @@ const SAVE_DELAY_MS = 5000;
 let dirty = false;
 
 function updateLabel() {
-    if (exports?.result)
-        exports.result.text = count.toString();
+    if (result)
+        result.text = count.toString();
 }
 
 async function saveCount() {

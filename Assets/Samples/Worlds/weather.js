@@ -2,9 +2,20 @@ import console from 'console';
 import { get } from 'http';
 import { setTimeout } from 'scheduler';
 
-export let exports = {
-    result: null,
-};
+/**
+ * @export {TextMeshProUGUI} result
+ * @name Text
+ * Display the weather
+ *
+ * @export {event} weather
+ * @name Weather
+ * Fired when the weather is fetched
+ * @param {float} temperature
+ * Temperature value.
+ * @param {string} unit
+ * Temperature unit (e.g. "°C").
+ */
+import { result, weather } from 'nox:exports';
 
 async function fetch() {
     let delay = 900 * 1000;
@@ -29,11 +40,16 @@ async function fetch() {
             throw new Error("Fetching weather not available.");
 
         data = await res.body.json();
-        
-        if (exports?.result)
-            exports.result.text = `${data.current.temperature_2m}${data.current_units.temperature_2m}`;
-        
-        console.log(`Weather: ${data.current.temperature_2m}${data.current_units.temperature_2m}`);
+
+        const temperature = data.current.temperature_2m;
+        const unit = data.current_units.temperature_2m;
+
+        if (result)
+            result.text = `${temperature}${unit}`;
+
+        weather.emit(temperature, unit);
+
+        console.log(`Weather: ${temperature}${unit}`);
 
         const time = new Date(data.current.time + 'Z').getTime();
         const interval = data.current.interval * 1000;

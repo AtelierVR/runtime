@@ -5,9 +5,10 @@ import console from 'console';
 // taken when the script is loaded (before any player joins).
 import players from 'players';
 
-export let exports = {
-  players: null,
-};
+/**
+ * @export {TextMeshProUGUI} result  Liste des joueurs connectés.
+ */
+import { result } from 'nox:exports';
 
 /** Last rendered text, so the label is only re-assigned when it actually changes. */
 let last = null;
@@ -33,13 +34,13 @@ export function onUpdate() {
 }
 
 function updateList() {
-  if (!exports || !exports.players) return;
+  if (!result) return;
 
   const text = players.all.map(format).join('\n');
   if (text === last) return;
 
   last = text;
-  exports.players.text = text;
+  result.text = text;
 }
 
 /** `Display` wrapped in a RichText colour tag when the player belongs to a team. */

@@ -10,8 +10,8 @@ import console from 'console';
  * any session exposing network information (relay, a future networked backend, …) and simply
  * reports "Disconnected" for sessions without a transport (offline).
  *
- * Bind `exports.result` to any component exposing a `text` property (UnityEngine.UI.Text,
- * TextMeshPro, …) and, optionally, override `exports.pattern` / `exports.interval` in the
+ * Bind `result` to any component exposing a `text` property (UnityEngine.UI.Text,
+ * TextMeshPro, …) and, optionally, override `pattern` / `interval` in the
  * inspector.
  *
  * Live values come from the `network` module (read through the namespace: a named import would
@@ -40,14 +40,12 @@ const DEFAULT_PATTERN =
     'Players: {players}\n' +
     'Server time: {time}';
 
-export let exports = {
-    /** Text component receiving the rendered stats (bound in the inspector). */
-    result: null,
-    /** Template rendered into `result.text`. */
-    pattern: DEFAULT_PATTERN,
-    /** Refresh period in seconds. */
-    interval: 0.25,
-};
+/**
+ * @export {TextMeshProUGUI} result  Composant recevant les statistiques.
+ * @export {string} pattern          Gabarit rendu dans `result.text`.
+ * @export {number} interval         Période de rafraîchissement, en secondes.
+ */
+import { result, pattern, interval } from 'nox:exports';
 
 // ── State ────────────────────────────────────────────────────────────────
 
@@ -61,12 +59,12 @@ export function onAwake() {
 }
 
 export function onUpdate() {
-    if (!exports.result)
+    if (!result)
         return;
 
     elapsed += time.deltaTime;
-    const interval = exports.interval > 0 ? exports.interval : 0.25;
-    if (elapsed < interval)
+    const period = interval > 0 ? interval : 0.25;
+    if (elapsed < period)
         return;
 
     elapsed = 0;
@@ -105,7 +103,7 @@ export function onPlayerLeft(player) {
 
 /** Force a render on the next call even if the value did not change (`force`). */
 export function refresh(force) {
-    if (!exports.result)
+    if (!result)
         return;
 
     const text = render();
@@ -113,7 +111,7 @@ export function refresh(force) {
         return;
 
     lastRendered = text;
-    exports.result.text = text;
+    result.text = text;
 }
 
 function render() {
@@ -136,11 +134,11 @@ function render() {
     const payload = network.payloadSize | 0;
     const count = players.count | 0;
 
-    const pattern = typeof exports.pattern === 'string' && exports.pattern.length > 0
-        ? exports.pattern
+    const effectivePattern = typeof pattern === 'string' && pattern.length > 0
+        ? pattern
         : DEFAULT_PATTERN;
 
-    return pattern
+    return effectivePattern
         .replace(/\{state\}/g, state)
         .replace(/\{connected\}/g, connected ? 'yes' : 'no')
         .replace(/\{reconnecting\}/g, reconnecting ? 'yes' : 'no')

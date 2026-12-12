@@ -9,17 +9,18 @@ import Gizmo, { isEnabled, wireSphere, wireDisc, line } from 'gizmo';
 
 // Event ID for sphere sync packets
 
-export let exports = {
-    zoneRadius: 5,
-    target: null
-};
+/**
+ * @export {number} zoneRadius      Rayon de la zone de synchronisation.
+ * @export {Transform} target       Cible de la sphère.
+ */
+import { zoneRadius, target } from 'nox:exports';
 
 // Zone center: parent transform position, or spawn position as fallback
 let zoneCenter = null;
 
 export function onAwake() {
-    zoneCenter = exports?.target?.position ?? transform.position;
-    console.log(`SyncedSphere: zone center (${zoneCenter.x}, ${zoneCenter.y}, ${zoneCenter.z}), radius ${exports.zoneRadius}`);
+    zoneCenter = target?.position ?? transform.position;
+    console.log(`SyncedSphere: zone center (${zoneCenter.x}, ${zoneCenter.y}, ${zoneCenter.z}), radius ${zoneRadius}`);
 }
 
 const SYNC_EVENT = crc64('sphere.sync');
@@ -65,11 +66,11 @@ export function onEvent(key, raw, sender) {
 export function onFixedUpdate() {
     if (!rigidbody) return;
 
-    const center = exports?.target?.position ?? zoneCenter;
+    const center = target?.position ?? zoneCenter;
     if (!center) return;
 
     const pos    = transform.position;
-    const radius = exports?.zoneRadius ?? 5;
+    const radius = zoneRadius ?? 5;
     const dx     = pos.x - center.x;
     const dy     = pos.y - center.y;
     const dz     = pos.z - center.z;
@@ -101,9 +102,9 @@ export function onFixedUpdate() {
 
 export function onGizmo() {
     if (!isEnabled) return;
-    const center = exports?.target?.position ?? zoneCenter;
+    const center = target?.position ?? zoneCenter;
     if (!center) return;
-    const radius = exports?.zoneRadius ?? 5;
+    const radius = zoneRadius ?? 5;
 
     // Zone sphere boundary (green)
     Gizmo.color = [0, 1, 0, 0.8];

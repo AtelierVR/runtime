@@ -46,10 +46,10 @@ const CHOOSE_EVENT = crc64('team.choose');
 /** Text of the team button before the player picks a team. */
 const DEFAULT_LABEL = 'Choose Team';
 
-export let exports = {
-    /** Text of the team button: the team of the local player. */
-    button: null,
-};
+/**
+ * @export {TextMeshProUGUI} button  Texte du bouton d'équipe (équipe du joueur local).
+ */
+import { button } from 'nox:exports';
 
 // ── State ────────────────────────────────────────────────────────────────
 
@@ -213,6 +213,6 @@ function apply(player, index) {
 // ── UI ───────────────────────────────────────────────────────────────────
 
 function refresh() {
-    if (exports?.button)
-        exports.button.text = myTeam >= 0 ? TEAMS[myTeam].name : DEFAULT_LABEL;
+    if (button)
+        button.text = myTeam >= 0 ? TEAMS[myTeam].name : DEFAULT_LABEL;
 }
