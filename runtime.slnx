@@ -75,8 +75,11 @@
     <Project Path="Packages/nox.avatars.modules/Common/Nox.CCK.Avatars.Common.gen.csproj" />
     <Project Path="Packages/nox.avatars.modules/Editor/Nox.CCK.Avatars.Modules.Editor.gen.csproj" />
     <Project Path="Packages/nox.avatars.modules/EyeLooks/Nox.CCK.Avatars.EyeLooks.gen.csproj" />
+    <Project Path="Packages/nox.avatars.modules/EyeLooks/SDK/Nox.Avatars.EyeLooks.gen.csproj" />
     <Project Path="Packages/nox.avatars.modules/Hand/Nox.CCK.Avatars.Hand.gen.csproj" />
     <Project Path="Packages/nox.avatars.modules/Hand/SDK/Nox.Avatars.Hand.gen.csproj" />
+    <Project Path="Packages/nox.avatars.modules/LipSync/Nox.CCK.Avatars.LipSync.gen.csproj" />
+    <Project Path="Packages/nox.avatars.modules/LipSync/SDK/Nox.Avatars.LipSync.gen.csproj" />
     <Project Path="Packages/nox.avatars.modules/Menus/Nox.CCK.Avatars.Menus.gen.csproj" />
     <Project Path="Packages/nox.avatars.modules/Menus/SDK/Nox.Avatars.Menus.gen.csproj" />
     <Project Path="Packages/nox.avatars.modules/Parameters/Nox.CCK.Avatars.Parameters.gen.csproj" />
@@ -147,6 +150,7 @@
     <Project Path="Packages/nox.jint/CCK/Nox.CCK.Jint.gen.csproj" />
     <Project Path="Packages/nox.jint/Runtime/Nox.Jint.Runtime.gen.csproj" />
     <Project Path="Packages/nox.jint/SDK/Nox.Jint.gen.csproj" />
+    <Project Path="Packages/nox.keybinding/CCK/Nox.CCK.KeyBinding.gen.csproj" />
     <Project Path="Packages/nox.keybinding/Runtime/Nox.KeyBinding.Runtime.gen.csproj" />
     <Project Path="Packages/nox.keybinding/SDK/Nox.KeyBinding.gen.csproj" />
     <Project Path="Packages/nox.loader/Nox.ModLoader.gen.csproj" />
@@ -253,6 +257,9 @@
     <Project Path="Packages/rootmotion.finalik/Editor/RootMotion.Editor.gen.csproj" />
     <Project Path="Packages/rootmotion.finalik/RootMotion.gen.csproj" />
   </Folder>
+  <Folder Name="/Packages/fr.hactazia.bundle/" />
+  <Folder Name="/Packages/fr.hactazia.bundle/Bundles/" />
+  <Folder Name="/Packages/fr.hactazia.bundle/Bundles/Tools~/" />
   <Folder Name="/Packages/nox.cck/" />
   <Project Path="Assets/Assembly-CSharp-Editor.gen.csproj" />
   <Project Path="Assets/Assembly-CSharp.gen.csproj" />
