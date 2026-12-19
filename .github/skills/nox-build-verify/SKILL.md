@@ -1,9 +1,16 @@
 ---
 name: nox-build-verify
-description: 'How to compile, format, launch Unity and verify changes in the Nox runtime. Use after any C# edit, when a compile error must be explained, when starting/stopping the Unity editor, or when running dotnet/Unity builds. Covers runtime.slnx, StyleExample, unity.sh, the nox MCP control server and the logs.'
+description: 'How to compile, format, launch Unity and verify changes in the Nox runtime. Use ONLY when the user asks to build/compile/check errors, when a compile error must be explained, when starting/stopping the Unity editor, or when running dotnet/Unity builds. Do not build after every edit. Covers runtime.slnx, StyleExample, unity.sh, the nox MCP control server and the logs.'
 ---
 
 # Nox build & verify
+
+## When to build (on demand)
+
+- **Do not run `dotnet build` after every edit.** A build takes minutes and is not needed to deliver a change; the user asked to skip it.
+- Build only when: the user explicitly asks (`build`, `compile`, `check errors`, `est-ce que ça compile`), `get_errors`/the editor reports a compile error to diagnose, or just before a commit when the user asks for a verified commit.
+- After an edit, the default verification is `get_errors` on the touched files (editor diagnostics); report only what it returned.
+- Never claim a build passed without having run it.
 
 ## What "building" means here
 
@@ -58,8 +65,8 @@ Environment knobs: `UNITY_EDITOR` (editor binary, default the `6000.4.4f1` insta
 
 ## Verifying a change
 
-1. `get_errors` on every edited file.
-2. `dotnet build runtime.slnx -v m` — must be clean, no new warnings.
+1. `get_errors` on every edited file — this is the default check, no build needed.
+2. `dotnet build runtime.slnx -v m` only on demand (see above) — must be clean, no new warnings.
 3. For runtime behaviour, start Unity and exercise the feature through the `nox` MCP control server (or a probe script), then stop it.
 4. Report the exact command run and its result; do not claim a build passed without the output.
 

@@ -37,6 +37,13 @@ Authoritative sources: `.editorconfig` at the repo root and `StyleExample/MyForm
 - No index / range operators, no primary constructors (LangVersion 9, netstandard2.1).
 - `using var x = ...;` preferred over a `using (...) { }` block when the scope is the method.
 
+## Line wrapping
+
+- Keep lines around 100 columns; wrap long fluent chains at **each** `.` (the `.` starts the continuation line).
+- Wrap an `if` condition (`&&` / `||`) across lines **only when the line is too long** (around 100 columns); a short condition stays on one line. Operator at the start of the continuation.
+- A ternary in a declaration or assignment goes across lines: condition first, then `? ...` and `: ...` indented (`var x = c` / `? a` / `: b;`).
+- Long call arguments go one per line between the parentheses (closing `)` on its own line); long messages are wrapped rather than left on one line.
+
 ## Alignment (manual, after formatting)
 
 Adjacent lines at the **same indentation**, with no blank line and no comment between them, are aligned as a group:
@@ -52,6 +59,12 @@ Run the repo task **`Align C# declarations (=)`** (or `powershell StyleExample/A
 - **No comments in new or edited code.** No XML doc, no explanatory `//`, no `TODO` breadcrumbs. Names and structure must carry the intent. Put explanations in the chat message instead.
 - If a comment is truly unavoidable, it must be in **English** (existing files still hold legacy French comments; leave them, do not translate).
 - Never add `/// <summary>` just to match a file that has them; only keep what is already there.
+
+## Common compile traps
+
+- `Logger` collides with `UnityEngine.Logger` when both namespaces are imported: alias it (`using Logger = Nox.CCK.Utils.Logger;`).
+- `.meta` for a script referenced by a scene needs the right `guid` (create the `.meta` yourself when adding a script).
+- `IAssetDescriptor` lives in `Nox.CCK.Assets`: an Editor asmdef must reference it explicitly.
 
 ## Unity / project helpers
 
@@ -74,5 +87,6 @@ Prefer the `Nox.CCK.Utils` extensions over raw Unity calls:
 1. Read `nox-preferences` (living rules) and the neighbouring file for local conventions.
 2. Write the code with tabs, K&R braces, `var`, `_camelCase`, `SCREAMING_SNAKE_CASE`.
 3. No new comments.
-4. Run `Align C# declarations (=)` on the edited file if it contains adjacent declaration/assignment groups.
-5. Build/verify with the `nox-build-verify` skill; check `get_errors` on the file.
+4. Check the touched file for unused `using` directives (IDE0005) and stray/excessive indentation (tabs only, aligned with the surrounding code).
+5. Run `Align C# declarations (=)` on the edited file if it contains adjacent declaration/assignment groups.
+6. Build/verify with the `nox-build-verify` skill; check `get_errors` on the file.

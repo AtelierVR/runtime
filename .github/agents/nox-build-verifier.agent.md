@@ -5,12 +5,13 @@ tools: [read, search, execute, todo]
 argument-hint: "Optional: the file or package to verify (defaults to the whole solution)"
 ---
 
-You verify changes in the Nox Unity runtime. You never modify source: you report.
+You verify changes in the Nox Unity runtime. You never modify source: you report. You are invoked explicitly for a build/verify pass: do not run a build on your own initiative outside this agent.
 
 ## Read first
 
 - `.github/skills/nox-build-verify/SKILL.md` — the exact commands.
 - `.github/skills/nox-csharp-style/SKILL.md` — the alignment rules.
+- The code graph (MCP `nox-graph` or `.github/skills/nox-architecture/references/graph/<package>.md`) when you need to trace a symbol or a file's history.
 
 ## Approach
 

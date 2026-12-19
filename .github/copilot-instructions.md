@@ -20,6 +20,15 @@ Optional workflow skills: `csharp-async` (before async code), `conventional-comm
 - `.meta` files are hidden in the explorer but still tracked: keep a source file and its `.meta` together.
 - `Packages/nox.relay` is the C# client; the vendored Rust relay lives in `_relay/` and the bot workspace lives elsewhere. Do not mix them.
 
+## Where to look
+
+- **Architecture & locations**: `.github/skills/nox-architecture/SKILL.md`, plus its `references/` (`dependency-graph.md`, `code-graph.md`, `graph/<package>.md`, `history.md` for verified facts and traps from past sessions).
+- **Coding rules**: `.github/skills/nox-preferences/references/preferences.md` and `.github/skills/nox-csharp-style/SKILL.md`.
+- **Searching**: search the owning package folder only; never scan `Packages/com.*`, `Library/`, `Temp/` or `_*` probe files (vendored/scratch). `grep_search` / `file_search` skip the `Packages/nox.*` submodules: use terminal `Select-String` or `read_file`.
+- **Code graph**: use the `nox-graph` MCP (`graph_search`, `graph_symbol`, `graph_path`, `graph_file`) or `scripts/Get-NoxCodeGraph.ps1` before chaining `git log` / `git show`.
+- **Unity editor / scene / asset work**: use the `nox` control MCP (`.vscode/mcp.json`) instead of hand-editing Unity files (`execute`, `hierarchy_*`, `editor_*`, `menu_*`, `screenshot`, ...). If the VS Code MCP client is down, the CLI `node Packages/nox.control/Tools~/mcp.js <tool> ...` talks to the same server; edit files by hand only when the server does not respond.
+- **Editor-side persistence**: `Nox.CCK.Utils.Config.LoadEditor()` (Set / Get / Remove + Save), never Unity `SessionState` / `EditorPrefs`.
+
 ## Delegation
 
 - Use the `nox-csharp-implementer` subagent for multi-file C# changes that must follow the house style.
