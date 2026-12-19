@@ -41,7 +41,7 @@ MonoBehaviour:
   m_Name: Standalone Settings
   m_EditorClassIdentifier: 
   m_LoaderManagerInstance: {fileID: 6478624053852000634}
-  m_InitManagerOnStart: 0
+  m_InitManagerOnStart: 1
 --- !u!114 &-5642229031215423552
 MonoBehaviour:
   m_ObjectHideFlags: 0
