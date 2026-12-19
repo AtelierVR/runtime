@@ -154,3 +154,10 @@ Packages/packages-lock.json
 
 # Local jint checkout: dropped from the submodule registry, kept for reference
 /Packages/nox.sessions.jint/
+
+# Generated code-graph cache (regenerate with Get-NoxCodeGraph.ps1)
+/.github/skills/nox-architecture/references/graph/
+/.github/skills/nox-architecture/references/code-graph.md
+
+# Local scratch patch
+/xr-mirror-back.patch
