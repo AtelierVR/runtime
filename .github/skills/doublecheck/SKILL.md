@@ -5,7 +5,7 @@ description: 'Verify factual claims in a response before presenting them: extrac
 
 # Doublecheck
 
-For responses that assert facts (API behaviour, version specifics, protocol details, Unity/VRChat semantics, citations), run this check before answering.
+For responses that assert facts (API behaviour, version specifics, protocol details, Unity/OpenXR semantics, citations), run this check before answering.
 
 ## When it applies
 
@@ -36,5 +36,5 @@ If any claim is `DISPUTED` or `FABRICATION RISK`, put the warning at the top of 
 ## In this repo
 
 - The code is the source of truth: cite `Packages/...` paths and symbols, not memory.
-- Unity/OpenXR/VRChat behaviour: cite the version (`6000.4.4f1`) and the package, and say when it was observed in the running editor rather than read from code.
+- Unity/OpenXR behaviour: cite the version (`6000.4.4f1`) and the package, and say when it was observed in the running editor rather than read from code.
 - Never state that a build passed, a test ran, or a symbol exists without the command output or a file reference.
