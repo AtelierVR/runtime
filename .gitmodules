@@ -46,9 +46,6 @@
 [submodule "Packages/nox.settings"]
 	path = Packages/nox.settings
 	url = git@github.com:AtelierVR/nox.settings.git
-[submodule "Packages/ffmpeg.unity"]
-	path = Packages/ffmpeg.unity
-	url = git@github.com:hactazia/FFmpeg.Unity.git
 [submodule "Packages/nox.xr"]
 	path = Packages/nox.xr
 	url = git@github.com:AtelierVR/nox.xr.git
@@ -79,9 +76,6 @@
 [submodule "Packages/nox.keybinding"]
 	path = Packages/nox.keybinding
 	url = git@github.com:AtelierVR/nox.keybinding.git
-[submodule "Packages/nox.microphone"]
-	path = Packages/nox.microphone
-	url = git@github.com:AtelierVR/nox.microphone.git
 [submodule "Packages/nox.table"]
 	path = Packages/nox.table
 	url = git@github.com:AtelierVR/nox.table.git
