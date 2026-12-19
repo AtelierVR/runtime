@@ -17,7 +17,7 @@
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj"
     },
-    "dotnet.defaultSolution": "runtime.slnx",
+    "dotnet.defaultSolution": "runtime.linux.slnx",
     "dotnet.preferCSharpExtension": false,
     "[csharp]": {
         "editor.insertSpaces": false,
