@@ -131,6 +131,9 @@ MonoBehaviour:
   - {fileID: 9102103563416250704}
   - {fileID: -5048107019738876075}
   - {fileID: 2826490366128784835}
+  - {fileID: 2555986814505441948}
+  - {fileID: 4773121808673124031}
+  - {fileID: 5976593383048656281}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -185,6 +188,28 @@ MonoBehaviour:
   version: 0.0.1
   featureIdInternal: com.unity.openxr.feature.input.handinteractionposes
   openxrExtensionStrings: XR_EXT_hand_interaction
+  company: Unity
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
+--- !u!114 &-8449074165620701874
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f8c14b7d29a4e5db6017c8fa42e93d1, type: 3}
+  m_Name: MockAllBuildTargetGroupsFeature WebGL
+  m_EditorClassIdentifier: Unity.XR.OpenXR.Tests::UnityEngine.XR.OpenXR.Tests.MockAllBuildTargetGroupsFeature
+  m_enabled: 0
+  nameUi: Mock All Build Target Groups Feature
+  version: 0.0.1
+  featureIdInternal: com.unity.openxr.tests.feature.allbuildtargetgroups
+  openxrExtensionStrings: 
   company: Unity
   priority: 0
   targetOpenXRApiVersion: 
@@ -1601,6 +1626,28 @@ MonoBehaviour:
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
+--- !u!114 &-1924518209943552296
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da746e6f4638096449a22172ac0c204d, type: 3}
+  m_Name: MockAdditiveFeature Android
+  m_EditorClassIdentifier: Unity.XR.OpenXR.Tests::UnityEngine.XR.OpenXR.Tests.MockAdditiveFeature
+  m_enabled: 0
+  nameUi: Mock Meta Controller
+  version: 0.0.1
+  featureIdInternal: com.unity.openxr.feature.input.partner.additive
+  openxrExtensionStrings: 
+  company: MockUnity
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
 --- !u!114 &-1866554309797372171
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1775,6 +1822,28 @@ MonoBehaviour:
   featureIdInternal: com.unity.openxr.feature.arfoundation-androidxr-scene-meshing
   openxrExtensionStrings: XR_ANDROID_scene_meshing
   company: Unity Technologies
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
+--- !u!114 &-621036695837399263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f8c14b7d29a4e5db6017c8fa42e93d1, type: 3}
+  m_Name: MockAllBuildTargetGroupsFeature Android
+  m_EditorClassIdentifier: Unity.XR.OpenXR.Tests::UnityEngine.XR.OpenXR.Tests.MockAllBuildTargetGroupsFeature
+  m_enabled: 0
+  nameUi: Mock All Build Target Groups Feature
+  version: 0.0.1
+  featureIdInternal: com.unity.openxr.tests.feature.allbuildtargetgroups
+  openxrExtensionStrings: 
+  company: Unity
   priority: 0
   targetOpenXRApiVersion: 
   required: 0
@@ -2489,6 +2558,9 @@ MonoBehaviour:
   - {fileID: -5188882922176083060}
   - {fileID: 2332849381212994072}
   - {fileID: -3234594776103258304}
+  - {fileID: 3254219760708525569}
+  - {fileID: -621036695837399263}
+  - {fileID: -1924518209943552296}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -2687,6 +2759,28 @@ MonoBehaviour:
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
+--- !u!114 &2555986814505441948
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19db6adf5be3433989f34a1788172b2c, type: 3}
+  m_Name: MockInteractionFeature Standalone
+  m_EditorClassIdentifier: Unity.XR.OpenXR.Tests::UnityEngine.XR.OpenXR.Tests.MockInteractionFeature
+  m_enabled: 0
+  nameUi: Mock Interaction Feature
+  version: 0.0.1
+  featureIdInternal: com.unity.openxr.feature.input.mockinteraction
+  openxrExtensionStrings: 
+  company: Unity
+  priority: -2147483648
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
 --- !u!114 &2568988978549156265
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2845,6 +2939,28 @@ MonoBehaviour:
   openxrExtensionStrings: XR_HTC_enterprise_command
   company: HTC
   priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
+--- !u!114 &3254219760708525569
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19db6adf5be3433989f34a1788172b2c, type: 3}
+  m_Name: MockInteractionFeature Android
+  m_EditorClassIdentifier: Unity.XR.OpenXR.Tests::UnityEngine.XR.OpenXR.Tests.MockInteractionFeature
+  m_enabled: 0
+  nameUi: Mock Interaction Feature
+  version: 0.0.1
+  featureIdInternal: com.unity.openxr.feature.input.mockinteraction
+  openxrExtensionStrings: 
+  company: Unity
+  priority: -2147483648
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
@@ -3255,6 +3371,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
   - {fileID: -8874304829921078}
+  - {fileID: -8449074165620701874}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -3318,6 +3435,28 @@ MonoBehaviour:
   customRuntimeLoaderName: 
   m_MessageSeverity: 4369
   m_MessageType: 15
+--- !u!114 &4773121808673124031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f8c14b7d29a4e5db6017c8fa42e93d1, type: 3}
+  m_Name: MockAllBuildTargetGroupsFeature Standalone
+  m_EditorClassIdentifier: Unity.XR.OpenXR.Tests::UnityEngine.XR.OpenXR.Tests.MockAllBuildTargetGroupsFeature
+  m_enabled: 0
+  nameUi: Mock All Build Target Groups Feature
+  version: 0.0.1
+  featureIdInternal: com.unity.openxr.tests.feature.allbuildtargetgroups
+  openxrExtensionStrings: 
+  company: Unity
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
 --- !u!114 &4794328707385588759
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3661,6 +3800,28 @@ MonoBehaviour:
   featureIdInternal: vive.openxr.feature.compositionlayer.passthrough
   openxrExtensionStrings: XR_HTC_passthrough
   company: HTC
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
+--- !u!114 &5976593383048656281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da746e6f4638096449a22172ac0c204d, type: 3}
+  m_Name: MockAdditiveFeature Standalone
+  m_EditorClassIdentifier: Unity.XR.OpenXR.Tests::UnityEngine.XR.OpenXR.Tests.MockAdditiveFeature
+  m_enabled: 0
+  nameUi: Mock Meta Controller
+  version: 0.0.1
+  featureIdInternal: com.unity.openxr.feature.input.partner.additive
+  openxrExtensionStrings: 
+  company: MockUnity
   priority: 0
   targetOpenXRApiVersion: 
   required: 0

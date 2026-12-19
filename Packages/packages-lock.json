@@ -13,12 +13,6 @@
       "source": "embedded",
       "dependencies": {}
     },
-    "com.earnestrobot.autohand": {
-      "version": "file:com.earnestrobot.autohand",
-      "depth": 0,
-      "source": "embedded",
-      "dependencies": {}
-    },
     "com.gator-dragon-games.jigglephysics": {
       "version": "https://github.com/AtelierVR/JigglePhysics.git#unity7",
       "depth": 0,
@@ -588,9 +582,9 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.xr.openxr": {
-      "version": "https://github.com/AtelierVR/com.unity.xr.openxr.git#1.19.0-linux",
+      "version": "file:com.unity.xr.openxr",
       "depth": 0,
-      "source": "git",
+      "source": "embedded",
       "dependencies": {
         "com.unity.xr.management": "4.4.0",
         "com.unity.xr.legacyinputhelpers": "2.1.2",
@@ -598,8 +592,7 @@
         "com.unity.xr.core-utils": "2.3.0",
         "com.unity.modules.androidjni": "1.0.0",
         "com.unity.modules.xr": "1.0.0"
-      },
-      "hash": "1dc52d7a87299b3e763ba539c2770da25e5495b9"
+      }
     },
     "nox.assetbundles": {
       "version": "file:nox.assetbundles",
@@ -626,12 +619,6 @@
       "dependencies": {
         "com.unity.animation.rigging": "1.4.1"
       }
-    },
-    "nox.avatars.autohand": {
-      "version": "file:nox.avatars.autohand",
-      "depth": 0,
-      "source": "embedded",
-      "dependencies": {}
     },
     "nox.avatars.finalik": {
       "version": "file:nox.avatars.finalik",
@@ -737,12 +724,6 @@
     },
     "nox.jiggles": {
       "version": "file:nox.jiggles",
-      "depth": 0,
-      "source": "embedded",
-      "dependencies": {}
-    },
-    "nox.jint": {
-      "version": "file:nox.jint",
       "depth": 0,
       "source": "embedded",
       "dependencies": {}
@@ -854,12 +835,6 @@
     },
     "nox.sessions": {
       "version": "file:nox.sessions",
-      "depth": 0,
-      "source": "embedded",
-      "dependencies": {}
-    },
-    "nox.sessions.jint": {
-      "version": "file:nox.sessions.jint",
       "depth": 0,
       "source": "embedded",
       "dependencies": {}

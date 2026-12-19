@@ -25,9 +25,6 @@
 [submodule "Packages/nox.game.builder"]
 	path = Packages/nox.game.builder
 	url = git@github.com:AtelierVR/nox.game.builder.git
-[submodule "Packages/com.earnestrobot.autohand"]
-	path = Packages/com.earnestrobot.autohand
-	url = git@github.com:AtelierVR/nox.autohand.git
 [submodule "Packages/rootmotion.finalik"]
 	path = Packages/rootmotion.finalik
 	url = git@github.com:AtelierVR/nox.finalik.git
@@ -116,10 +113,6 @@
 [submodule "Packages/nox.editor"]
         path = Packages/nox.editor
         url = git@github.com:AtelierVR/nox.editor.git
-[submodule "Packages/nox.avatars.autohand"]
-	path = Packages/nox.avatars.autohand
-	url = git@github.com:AtelierVR/nox.avatars.autohand
-	branch = developement
 [submodule "Packages/nox.jiggles"]
 	path = Packages/nox.jiggles
 	url = git@github.com:AtelierVR/nox.jiggles.git
